@@ -9,3 +9,5 @@
 
 venv/
 .venv/
+
+mcp_course.egg-info/

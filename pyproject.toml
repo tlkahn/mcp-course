@@ -1,0 +1,21 @@
+[project]
+name = "mcp-course"
+version = "0.1.0"
+description = "O'Reilly Live Training: Building AI Agents with MCP"
+requires-python = ">=3.9"
+dependencies = [
+    "anthropic",
+    "arxiv",
+    "claude-agent-sdk>=0.1.21",
+    "httpx",
+    "ipykernel",
+    "mcp[cli]>=1.0.0",
+    "openai-agents",
+    "pandas>=2.0.0",
+    "prompt-toolkit",
+    "python-dotenv",
+    "rich",
+]
+
+[tool.setuptools]
+py-modules = []
